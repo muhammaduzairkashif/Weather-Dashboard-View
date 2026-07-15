@@ -1,0 +1,6 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Optional: install for colorized panels/tables in the CLI.
+# The app works fine without it (falls back to plain text output).
+rich>=13.0.0
